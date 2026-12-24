@@ -1,0 +1,83 @@
+---
+import '../styles/fonts.css';
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+import Logo from '../components/Logo.astro';
+import Botao from '../components/Botao.astro';
+import { PAGINAS } from '../lib/paginas';
+
+interface Props { titulo?: string }
+const { titulo } = Astro.props;
+const atual = Astro.url.pathname.replace(/\.html$/, '').replace(/(.)\/$/, '$1');
+const aria = (href: string) => (href === atual ? 'page' : undefined);
+const nomeDoSite = 'Proposta não oficial de site para a SPTech';
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>{titulo ? `${titulo} | ${nomeDoSite}` : nomeDoSite}</title>
+  <meta name="description" content="Proposta não oficial de estudante para o site de uma faculdade de tecnologia em São Paulo: cursos, estágio, empresas parceiras, mensalidades e processo seletivo." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script is:inline>
+    // antes de desenhar a página: contraste, tamanho da letra e, se houver animação, esconder o que vai entrar
+    (function () {
+      var r = document.documentElement, c, l;
+      try { c = localStorage.getItem('contraste'); l = parseFloat(localStorage.getItem('letra')); } catch (e) {}
+      if (c ? c === '1' : matchMedia('(prefers-contrast: more)').matches) r.classList.add('hc');
+      if (l >= 0.9 && l <= 1.4) r.style.setProperty('--scale', l);
+      // tela estreita já começa com o botão de menu, antes de o script carregar
+      if (!matchMedia('(min-width: 1000px)').matches) r.classList.add('compact');
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+        r.classList.add('pre');
+        setTimeout(function () { r.classList.remove('pre'); }, 2500);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="home" href="/"><Logo /></a>
+      <nav class="nav" aria-label="Principal">{PAGINAS.slice(0, 7).map(([href, nome]) => <a href={href} aria-current={aria(href)}>{nome}</a>)}</nav>
+      <div class="tools">
+        <button type="button" class="chipbtn" data-size="-1" aria-label="Diminuir a letra">A−</button>
+        <button type="button" class="chipbtn" data-size="1" aria-label="Aumentar a letra">A+</button>
+        <button type="button" class="chipbtn contrast" aria-pressed="false"><Icon nome="contrast" /><span>Alto contraste</span></button>
+        <button type="button" class="chipbtn menu-open" aria-expanded="false" aria-controls="menu"><Icon nome="menu" /><span>Menu</span></button>
+      </div>
+    </div>
+  </header>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="wrap">
+      <div class="top-row"><a class="home" href="/"><Logo /></a><button type="button" class="chipbtn menu-close"><Icon nome="x" /><span>Fechar</span></button></div>
+      <nav aria-label="Todas as páginas"><ul>{PAGINAS.map(([href, nome]) => <li><a href={href} aria-current={aria(href)}>{nome}</a></li>)}</ul></nav>
+      <div class="menu-size"><span>Tamanho da letra</span>
+        <button type="button" class="chipbtn" data-size="-1" aria-label="Diminuir a letra">A−</button>
+        <button type="button" class="chipbtn" data-size="1" aria-label="Aumentar a letra">A+</button>
+      </div>
+      <button type="button" class="chipbtn contrast wide" aria-pressed="false"><Icon nome="contrast" /><span>Alto contraste</span></button>
+    </div>
+  </div>
+  <main id="conteudo" tabindex="-1"><slot /></main>
+  <footer class="foot">
+    <div class="wrap">
+      <h2>Fale com a gente</h2>
+      <p>Atendimento de segunda a sexta, das 15h30 às 18h. Presencial às terças e quintas.</p>
+      <div class="actions">
+        <Botao href="/documentos" estilo="light" icone="message-circle">Atendimento ao aluno</Botao>
+        <Botao href="/processo-seletivo" estilo="primary" icone="clipboard-list">Processo seletivo</Botao>
+        <Botao href="/documentos" estilo="teal" icone="map-pin">Como chegar</Botao>
+      </div>
+      <ul class="pills">{PAGINAS.slice(7).map(([href, nome]) => <li><a href={href}>{nome}</a></li>)}</ul>
+      <p class="disclaimer">Proposta não oficial de estudante. Não é o site da SPTech e não recolhe dados.</p>
+    </div>
+  </footer>
+  <script>
+    import '../scripts/site.js';
+  </script>
+</body>
+</html>

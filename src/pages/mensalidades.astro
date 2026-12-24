@@ -1,0 +1,38 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Secao from '../components/Secao.astro';
+import Cabecalho from '../components/Cabecalho.astro';
+import Destaque from '../components/Destaque.astro';
+import Botao from '../components/Botao.astro';
+import Mosaico from '../components/Mosaico.astro';
+import { coluna } from '../lib/mosaico';
+
+const paineis = (await getCollection('mensalidades')).sort((a, b) => a.data.ordem - b.data.ordem);
+const colunas = ['Quando', 'Mensalidade cheia', 'Você paga', 'Bolsa estágio que a empresa paga'];
+const lateral = coluna(96, [['n', '0/0/0/96'], ['y', '48'], ['t', '96/0/0/0']]);
+---
+<Base titulo="Mensalidades">
+  <Secao>
+    <Cabecalho texto="Escolha o curso. Os valores são os de 2026, como o site da SPTech mostra hoje."><Destaque>Mensalidades</Destaque></Cabecalho>
+    <div class="tabs" role="tablist" aria-label="Curso">
+      {paineis.map((p, i) => <button type="button" role="tab" id={`aba-${p.id}`} aria-controls={`painel-${p.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? undefined : -1}>{p.data.aba}</button>)}
+    </div>
+    {paineis.map((p, i) => (
+      <div class="panel" id={`painel-${p.id}`} role="tabpanel" aria-labelledby={`aba-${p.id}`} data-off={i === 0 ? undefined : true}>
+        <table class="fees">
+          <thead><tr>{colunas.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+          <tbody>
+            {p.data.linhas.map((l) => (
+              <tr><th scope="row">{l.quando}</th><td data-label={colunas[1]}>{l.cheia}</td><td data-label={colunas[2]} class="pay"><span data-roll>{l.vocePaga}</span></td><td data-label={colunas[3]}>{l.bolsa}</td></tr>
+            ))}
+          </tbody>
+        </table>
+        <h2 class="h3">Flyer de mensalidades</h2>
+        <div class="flyer"><img src={p.data.flyer.imagem} width={p.data.flyer.largura} height={p.data.flyer.altura} alt={p.data.flyer.alt} /></div>
+        <aside class="notice"><div><h2 class="h3">Antes de decidir</h2><ul>{p.data.avisos.map((a) => <li>{a}</li>)}</ul></div><Mosaico {...lateral} class="side" /></aside>
+      </div>
+    ))}
+    <div class="actions"><Botao href="/processo-seletivo" estilo="primary">Como entrar</Botao><Botao href="/cursos">Comparar os cursos</Botao></div>
+  </Secao>
+</Base>

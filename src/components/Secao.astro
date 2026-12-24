@@ -1,0 +1,5 @@
+---
+interface Props { tom?: 'page' | 'white' | 'navy' | 'teal' }
+const { tom = 'page' } = Astro.props;
+---
+<section class={`sec sec-${tom}`}><div class="wrap"><slot /></div></section>

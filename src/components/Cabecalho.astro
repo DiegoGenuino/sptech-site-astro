@@ -1,0 +1,5 @@
+---
+interface Props { texto: string }
+const { texto } = Astro.props;
+---
+<header class="page-head"><h1 tabindex="-1"><slot /></h1><p class="lead">{texto}</p></header>

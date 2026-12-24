@@ -1,0 +1,17 @@
+{
+  "nome": "Ciência da Computação",
+  "nomeCurto": "Ciência da Computação",
+  "selo": "Bacharelado · 4 anos",
+  "resumo": "Para desenvolver sistemas, arquitetar soluções e trabalhar com dados.",
+  "inicioEstagio": "Estágio a partir do 2º ano",
+  "semestres": "eessssaa",
+  "cor": "yellow",
+  "imagem": "/img/mosaico-cco.jpg",
+  "imagemAlt": "Dois alunos de Ciência da Computação no mosaico da SPTech",
+  "diploma": "Bacharelado",
+  "duracao": "4 anos",
+  "quandoEstagio": "No 2º ano",
+  "valorNoEstagio": "R$ 2.468,00",
+  "preparaPara": "Desenvolvimento de sistemas, arquitetura de soluções, ciência de dados",
+  "ordem": 2
+}

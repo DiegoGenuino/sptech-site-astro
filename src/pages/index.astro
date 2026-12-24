@@ -1,0 +1,100 @@
+---
+import Base from '../layouts/Base.astro';
+import Secao from '../components/Secao.astro';
+import Titulo from '../components/Titulo.astro';
+import Destaque from '../components/Destaque.astro';
+import Botao from '../components/Botao.astro';
+import Pixels from '../components/Pixels.astro';
+import Atalhos from '../components/Atalhos.astro';
+import Blocos from '../components/Blocos.astro';
+import Legenda from '../components/Legenda.astro';
+import Mosaico from '../components/Mosaico.astro';
+import Parceiras from '../components/Parceiras.astro';
+import { emOrdem } from '../lib/conteudo';
+
+const cursos = await emOrdem('cursos');
+const parceiras = await emOrdem('parceiras');
+const destaques = parceiras.filter((p) => p.destaqueInicio).sort((a, b) => a.destaqueInicio - b.destaqueInicio);
+const numeros = [
+  ['100%', 'de bolsa no primeiro período'], ['18', 'meses de estágio garantido'],
+  [String(parceiras.length), 'empresas parceiras'], [String(cursos.length), 'cursos de graduação presenciais'],
+];
+const passos = [
+  { tom: 'tone-yellow', cor: 'w' as const, raios: '20/20/112/20', titulo: 'Primeiro você estuda', texto: 'O primeiro período é só de aulas, com bolsa de 100%.' },
+  { tom: 'tone-teal', cor: 'w' as const, raios: '20/56/56/20', titulo: 'Depois vem o estágio', texto: 'Garantido em uma empresa parceira, com aulas em outro horário.' },
+  { tom: 'tone-white', cor: 'n' as const, raios: '56', titulo: 'A empresa paga você', texto: 'A bolsa estágio vai direto da empresa para o aluno.' },
+];
+---
+<Base>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="pill">Faculdade de tecnologia em São Paulo</p>
+        <h1 tabindex="-1">Estude <Destaque>tecnologia</Destaque> com estágio <Destaque>garantido</Destaque></h1>
+        <p class="lead">Você estuda, trabalha na área e recebe apoio dos professores. O estágio é garantido a partir do 2º semestre em ADS e do 2º ano nos outros cursos de graduação.</p>
+        <div class="actions"><Botao href="/cursos" estilo="primary">Conhecer os cursos</Botao><Botao href="/mensalidades" estilo="light">Ver mensalidades</Botao></div>
+      </div>
+      <figure class="hero-photo"><img src="/img/grupo.jpg" width="563" height="419" alt="Equipe e alunos reunidos na escada da sede da São Paulo Tech School" /><i class="c-teal"></i><i class="c-yellow"></i></figure>
+    </div>
+    <Pixels />
+  </section>
+
+  <Secao>
+    <p class="eyebrow">Por que a SPTech</p>
+    <p class="statement">Aulas presenciais e estágio remunerado em empresas parceiras, <span>com bolsa de 100% no primeiro período.</span></p>
+    <ul class="numbers">{numeros.map(([n, t]) => <li><strong data-roll>{n}</strong><span>{t}</span></li>)}</ul>
+  </Secao>
+
+  <Secao tom="white">
+    <Titulo olho="Para cada público" texto="Escolha a frase que mais parece com você.">Por onde você quer começar?</Titulo>
+    <Atalhos itens={[
+      { titulo: 'Estou terminando o ensino médio', legenda: 'Cursos e como entrar', href: '/cursos' },
+      { titulo: 'Quero mudar de carreira', legenda: 'Horários e mensalidades', href: '/mensalidades' },
+      { titulo: 'Sou pai, mãe ou responsável', legenda: 'Estágio, valores e ensino', href: '/estagio' },
+      { titulo: 'Sou de uma empresa', legenda: 'Parceria de estágio e pós-graduação', href: '/empresas-parceiras' },
+    ]} />
+  </Secao>
+
+  <Secao>
+    <Titulo olho="Cursos" texto="Três cursos de graduação presenciais, todos com o primeiro período dedicado só aos estudos.">Escolha seu módulo</Titulo>
+    <ul class="courses">
+      {cursos.map((c) => (
+        <li class={`course tint-${c.cor}`}>
+          <img src={c.imagem} width="434" height="433" alt={c.imagemAlt} />
+          <div class="course-body">
+            <p class="chip">{c.selo}</p><h3>{c.nome}</h3><p>{c.resumo}</p>
+            <p class="strong">{c.inicioEstagio}</p>
+            <Blocos semestres={c.semestres} /><Legenda estudo="Só estudo" estagio="Com estágio" area="Na área" />
+            <p class="small">Cada bloco é um semestre.</p>
+          </div>
+          <div class="course-foot"><span class="notch"><Botao href="/cursos" estilo="primary">Ver o curso</Botao></span></div>
+        </li>
+      ))}
+    </ul>
+    <p class="after">Também há duas pós-graduações. <a href="/pos-graduacao">Ver pós-graduação</a></p>
+  </Secao>
+
+  <Secao tom="navy">
+    <Titulo olho="Estágio">Como o <Destaque>estágio</Destaque> funciona</Titulo>
+    <ol class="steps">
+      {passos.map((p) => <li class={`step ${p.tom}`}><Mosaico largura={112} altura={112} partes={[[0, 0, 112, 112, p.cor, p.raios]]} class="step-art" /><h3>{p.titulo}</h3><p>{p.texto}</p></li>)}
+    </ol>
+    <div class="actions"><Botao href="/estagio" estilo="primary">Entender o estágio</Botao></div>
+  </Secao>
+
+  <Secao tom="white">
+    <Titulo olho="Parcerias" texto="Algumas das empresas que o site da SPTech apresenta como parceiras."><span data-roll>{parceiras.length}</span> empresas parceiras</Titulo>
+    <Parceiras itens={destaques} colunas="four" />
+    <div class="actions"><Botao href="/empresas-parceiras">Ver as {parceiras.length} empresas</Botao></div>
+  </Secao>
+
+  <Secao>
+    <Titulo olho="A faculdade" texto="História, pós-graduação, dúvidas e documentos.">Mais sobre a SPTech</Titulo>
+    <Atalhos itens={[
+      { titulo: 'Nossa história', legenda: 'Missão e pilares da formação', href: '/a-sptech' },
+      { titulo: 'Pós-graduação', legenda: 'Gestão, liderança e tecnologia', href: '/pos-graduacao' },
+      { titulo: 'Dúvidas frequentes', legenda: 'Inscrições, bolsa e estágio', href: '/duvidas' },
+      { titulo: 'Documentos e contato', legenda: 'Edital, manual e telefones', href: '/documentos' },
+    ]} />
+  </Secao>
+</Base>

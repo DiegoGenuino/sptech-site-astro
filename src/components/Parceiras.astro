@@ -1,0 +1,7 @@
+---
+interface Props { itens: { nome: string; logo: string }[]; colunas: 'four' | 'five' }
+const { itens, colunas } = Astro.props;
+---
+<ul class={`partners ${colunas}`}>
+  {itens.map((p, i) => <li class={`partner c${i % 4}`}><img src={p.logo} alt={p.nome} width="168" height="80" loading="lazy" decoding="async" /></li>)}
+</ul>

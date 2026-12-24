@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import Secao from '../components/Secao.astro';
+import Cabecalho from '../components/Cabecalho.astro';
+import Destaque from '../components/Destaque.astro';
+import Botao from '../components/Botao.astro';
+import Parceiras from '../components/Parceiras.astro';
+import { emOrdem } from '../lib/conteudo';
+
+const parceiras = await emOrdem('parceiras');
+---
+<Base titulo="Empresas parceiras">
+  <Secao>
+    <Cabecalho texto="Estas são as empresas que o site da SPTech apresenta como parceiras."><span data-roll>{parceiras.length}</span> empresas <Destaque>parceiras</Destaque></Cabecalho>
+    <Parceiras itens={parceiras} colunas="five" />
+  </Secao>
+  <Secao tom="teal">
+    <div class="title"><h2>Sua empresa quer receber estagiários?</h2><p class="lead">Fale com a SPTech sobre parceria de estágio ou sobre pós-graduação para a sua equipe.</p></div>
+    <div class="actions"><Botao href="/documentos">Falar sobre parceria</Botao></div>
+  </Secao>
+</Base>

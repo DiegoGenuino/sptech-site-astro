@@ -1,0 +1,6 @@
+---
+import Icon from './Icon.astro';
+interface Props { href: string; estilo?: 'navy' | 'primary' | 'light' | 'teal'; icone?: string; externo?: boolean }
+const { href, estilo = 'navy', icone, externo = false } = Astro.props;
+---
+<a class={`btn btn-${estilo}`} href={href} target={externo ? '_blank' : undefined} rel={externo ? 'noopener' : undefined}>{icone && <Icon nome={icone} class="i btn-ico" />}<span><slot /></span><span class="dot"><Icon nome="arrow-right" /></span></a>

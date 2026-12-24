@@ -1,0 +1,5 @@
+---
+interface Props { olho?: string; texto?: string }
+const { olho, texto } = Astro.props;
+---
+<div class="title">{olho && <p class="eyebrow">{olho}</p>}<h2><slot /></h2>{texto && <p class="lead">{texto}</p>}</div>

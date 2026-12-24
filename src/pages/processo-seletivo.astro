@@ -1,0 +1,54 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Secao from '../components/Secao.astro';
+import Titulo from '../components/Titulo.astro';
+import Cabecalho from '../components/Cabecalho.astro';
+import Destaque from '../components/Destaque.astro';
+import Botao from '../components/Botao.astro';
+import Mosaico from '../components/Mosaico.astro';
+import Icon from '../components/Icon.astro';
+import { TOM, coluna, canto, type Cor } from '../lib/mosaico';
+
+const d = (await getEntry('processo', 'processo'))!.data;
+const enfeites: [Cor, string][] = [['t', '0/0/0/96'], ['y', '48'], ['r', '0/0/48/48']];
+const lateral = coluna(68, [['n', '0/0/0/68'], ['y', '34'], ['t', '68/0/0/0']]);
+const MARCADORES = 20;
+---
+<Base titulo="Processo seletivo">
+  <Secao>
+    <Cabecalho texto="São três fases, e é preciso passar em todas. O processo é gratuito, da inscrição à matrícula.">Como entrar na <Destaque>SPTech</Destaque></Cabecalho>
+    <aside class="notice">
+      <div><h2 class="h3">{d.aviso.titulo}</h2><p>{d.aviso.texto}</p><div class="actions"><Botao href="/documentos">Entrar na lista de interessados</Botao></div></div>
+      <Mosaico {...lateral} class="side" />
+    </aside>
+    <ul class="reqs">{d.requisitos.map((r) => <li><Icon nome={r.icone} /><p>{r.texto}</p></li>)}</ul>
+    <ol class="phases">
+      {d.fases.map((f, i) => {
+        const [cor, raios] = enfeites[i % enfeites.length];
+        const cheios = Math.round((f.peso * MARCADORES) / 100);
+        return (
+          <li class={`phase ${TOM[cor]}-meter`}>
+            <Mosaico {...canto(cor, raios)} class="corner" />
+            <p class="pct"><span class="vale">vale</span> <span data-roll>{f.peso}%</span><span class="sr"> da nota final</span></p>
+            <div class="meter" aria-hidden="true">{Array.from({ length: MARCADORES }, (_, n) => <i class={n < cheios ? 'on' : ''}></i>)}</div>
+            <h2 class="h3">{f.titulo}</h2><p>{f.texto}</p>
+          </li>
+        );
+      })}
+    </ol>
+  </Secao>
+  <Secao tom="white">
+    <Titulo texto={d.resumoDatas}>{d.tituloDatas}</Titulo>
+    <ul class="dates">{d.datas.map((x) => <li><strong>{x.etapa}</strong><span>{x.quando}</span></li>)}</ul>
+    <div class="actions"><Botao href="https://sptech.school/" externo>Ver aprovados no site oficial</Botao></div>
+  </Secao>
+  <Secao>
+    <Titulo texto={d.enderecoMatricula}>Documentos para a matrícula</Titulo>
+    <ul class="docs">{d.documentos.map((x) => <li><Icon nome={x.icone} /><div><strong>{x.titulo}</strong><p>{x.texto}</p></div></li>)}</ul>
+    <p class="after">Quem não faz a matrícula na data marcada perde a vaga.</p>
+  </Secao>
+  <Secao tom="white">
+    <Titulo texto={d.prouni}>Entrando pelo ProUni</Titulo>
+  </Secao>
+</Base>

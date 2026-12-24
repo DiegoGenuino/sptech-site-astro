@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Secao from '../components/Secao.astro';
+import Cabecalho from '../components/Cabecalho.astro';
+import Destaque from '../components/Destaque.astro';
+import Botao from '../components/Botao.astro';
+import Mosaico from '../components/Mosaico.astro';
+import Icon from '../components/Icon.astro';
+import { canto, type Cor } from '../lib/mosaico';
+import { emOrdem } from '../lib/conteudo';
+
+const perguntas = await emOrdem('perguntas');
+const enfeites: [Cor, string][] = [['t', '0/0/0/96'], ['y', '48'], ['r', '0/0/48/48'], ['n', '0/0/0/96'], ['t', '48'], ['y', '0/0/48/48'], ['r', '0/0/0/96'], ['n', '48']];
+---
+<Base titulo="Dúvidas frequentes">
+  <Secao>
+    <Cabecalho texto="As perguntas que mais aparecem, com respostas curtas.">Dúvidas <Destaque>frequentes</Destaque></Cabecalho>
+    <ul class="faqs">
+      {perguntas.map((p, n) => (
+        <li class={n === 0 ? 'faq open' : 'faq'}>
+          <Mosaico {...canto(...enfeites[n % enfeites.length])} class="corner" />
+          <h2><button type="button" aria-expanded={n === 0 ? 'true' : 'false'} aria-controls={`r${n}`}><span>{p.pergunta}</span><Icon nome="chevron-down" class="i chev" /></button></h2>
+          <div class="answer" id={`r${n}`}><p>{p.resposta}</p></div>
+        </li>
+      ))}
+    </ul>
+    <div class="actions"><Botao href="/processo-seletivo">Ver datas e documentos</Botao></div>
+  </Secao>
+</Base>

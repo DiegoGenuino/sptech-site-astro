@@ -1,0 +1,6 @@
+---
+interface Props { semestres: string; numerados?: boolean }
+const { semestres, numerados = false } = Astro.props;
+const TIPO: Record<string, [string, string]> = { e: ['s-estudo', 'só estudos'], s: ['s-estagio', 'estudo com estágio'], a: ['s-area', 'trabalhando na área'] };
+---
+<ol class:list={['blocks', { numbered: numerados }]}>{[...semestres].map((k, i) => <li class={TIPO[k][0]}><span aria-hidden="true">{numerados ? `${i + 1}º` : ''}</span><span class="sr">{i + 1}º semestre: {TIPO[k][1]}</span></li>)}</ol>

@@ -1,0 +1,35 @@
+{
+  "aba": "Análise e Desenvolvimento de Sistemas",
+  "ordem": 1,
+  "linhas": [
+    {
+      "quando": "1º semestre",
+      "cheia": "Bolsa de 100%",
+      "vocePaga": "R$ 0,00",
+      "bolsa": "Ainda sem estágio"
+    },
+    {
+      "quando": "2º ao 4º semestre",
+      "cheia": "R$ 2.710,65",
+      "vocePaga": "R$ 1.808,00",
+      "bolsa": "R$ 1.800 a R$ 2.200"
+    },
+    {
+      "quando": "5º semestre",
+      "cheia": "R$ 2.710,65",
+      "vocePaga": "R$ 1.808,00",
+      "bolsa": "Salário sugerido de R$ 2.600"
+    }
+  ],
+  "flyer": {
+    "imagem": "/img/flyer-ads.png",
+    "largura": 838,
+    "altura": 466,
+    "alt": "Flyer de mensalidades de Análise e Desenvolvimento de Sistemas, com os mesmos valores da tabela acima"
+  },
+  "avisos": [
+    "Ter um notebook é pré-requisito para cursar a faculdade.",
+    "Mensalidades ajustadas anualmente de acordo com o indicador do mercado.",
+    "O valor da bolsa estágio é definido pela empresa, que paga diretamente ao estagiário. Os valores acima são médias do último ano."
+  ]
+}

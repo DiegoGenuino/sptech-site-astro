@@ -1,0 +1,36 @@
+{
+  "aba": "Ciência da Computação e IA",
+  "ordem": 2,
+  "linhas": [
+    {
+      "quando": "1º ano",
+      "cheia": "Bolsa de 100%",
+      "vocePaga": "R$ 0,00",
+      "bolsa": "Ainda sem estágio"
+    },
+    {
+      "quando": "2º e 3º ano",
+      "cheia": "R$ 4.936,00",
+      "vocePaga": "R$ 2.468,00",
+      "bolsa": "R$ 2.000 a R$ 2.500"
+    },
+    {
+      "quando": "4º ano",
+      "cheia": "R$ 4.936,00",
+      "vocePaga": "R$ 2.468,00",
+      "bolsa": "Salário médio de R$ 4.000 a R$ 5.000"
+    }
+  ],
+  "flyer": {
+    "imagem": "/img/flyer-cco-ia.png",
+    "largura": 838,
+    "altura": 594,
+    "alt": "Flyer de mensalidades de Ciência da Computação e IA, com os mesmos valores da tabela acima"
+  },
+  "avisos": [
+    "Ter um notebook é pré-requisito para cursar a faculdade.",
+    "Mensalidades ajustadas anualmente de acordo com o indicador do mercado.",
+    "O valor da bolsa estágio é definido pela empresa, que paga diretamente ao estagiário. Os valores acima são médias do último ano.",
+    "Se a bolsa estágio não cobrir a mensalidade, a instituição avalia outra forma de pagamento para quem demonstrar dificuldade."
+  ]
+}

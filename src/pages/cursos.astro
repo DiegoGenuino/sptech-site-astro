@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import Secao from '../components/Secao.astro';
+import Titulo from '../components/Titulo.astro';
+import Cabecalho from '../components/Cabecalho.astro';
+import Destaque from '../components/Destaque.astro';
+import Botao from '../components/Botao.astro';
+import Blocos from '../components/Blocos.astro';
+import Legenda from '../components/Legenda.astro';
+import Icon from '../components/Icon.astro';
+import { emOrdem } from '../lib/conteudo';
+
+const cursos = await emOrdem('cursos');
+const perguntas = [
+  { icone: 'graduation-cap', texto: 'Que diploma é', campo: 'diploma' },
+  { icone: 'clock', texto: 'Quanto dura', campo: 'duracao' },
+  { icone: 'briefcase', texto: 'Quando começa o estágio', campo: 'quandoEstagio' },
+  { icone: 'wallet', texto: 'Quanto se paga no estágio', campo: 'valorNoEstagio' },
+  { icone: 'waypoints', texto: 'Para que prepara', campo: 'preparaPara' },
+];
+---
+<Base titulo="Cursos">
+  <Secao>
+    <Cabecalho texto="Lado a lado, com as mesmas perguntas para cada um.">Compare os <Destaque>três cursos</Destaque></Cabecalho>
+    <table class="compare">
+      <thead><tr><th scope="col"><span class="sr">Pergunta</span></th>{cursos.map((c) => <th scope="col">{c.nomeCurto}</th>)}</tr></thead>
+      <tbody>
+        {perguntas.map((p) => (
+          <tr>
+            <th scope="row"><Icon nome={p.icone} /><span>{p.texto}</span></th>
+            {cursos.map((c) => <td data-label={c.nomeCurto}>{p.campo === 'valorNoEstagio' ? <Fragment><span data-roll>{c[p.campo]}</span> por mês</Fragment> : c[p.campo]}</td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </Secao>
+  <Secao tom="white">
+    <Titulo texto="Cada bloco é um semestre.">O caminho de cada um, semestre a semestre</Titulo>
+    <Legenda estudo="Só estudos" estagio="Estudo com estágio garantido" area="Trabalhando na área" />
+    <ul class="paths">{cursos.map((c) => <li><h3>{c.nomeCurto}</h3><Blocos semestres={c.semestres} numerados /></li>)}</ul>
+    <div class="actions"><Botao href="/mensalidades" estilo="primary">Ver mensalidades</Botao><Botao href="/processo-seletivo">Como entrar</Botao></div>
+  </Secao>
+</Base>

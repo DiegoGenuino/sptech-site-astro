@@ -1,0 +1,6 @@
+---
+import { forma, type Parte } from '../lib/mosaico';
+interface Props { largura: number; altura: number; partes: Parte[]; class?: string }
+const { largura, altura, partes, class: classe = 'art' } = Astro.props;
+---
+<svg class={classe} viewBox={`0 0 ${largura} ${altura}`} preserveAspectRatio={classe === 'side' ? 'xMaxYMid slice' : undefined} aria-hidden="true">{partes.map(forma).map((f) => <path class={f.classe} d={f.d} />)}</svg>

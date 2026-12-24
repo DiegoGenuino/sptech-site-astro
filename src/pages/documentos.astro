@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import Secao from '../components/Secao.astro';
+import Titulo from '../components/Titulo.astro';
+import Cabecalho from '../components/Cabecalho.astro';
+import Destaque from '../components/Destaque.astro';
+import Icon from '../components/Icon.astro';
+import { emOrdem } from '../lib/conteudo';
+
+const contatos = await emOrdem('contatos');
+const documentos = await emOrdem('documentos');
+---
+<Base titulo="Documentos e contato">
+  <Secao>
+    <Cabecalho texto="Fale com o setor certo ou abra um documento oficial da faculdade.">Documentos e <Destaque>contato</Destaque></Cabecalho>
+    <ul class="contacts">
+      {contatos.map((c) => <li><Icon nome={c.icone} /><h2 class="h3">{c.titulo}</h2>{c.linhas.map((l: string, n: number) => <p class={n === 0 ? 'strong' : ''}>{l}</p>)}</li>)}
+    </ul>
+    <p class="after">Redes sociais: Instagram, TikTok e Facebook em sptech.school, e X em SptechSchool.</p>
+  </Secao>
+  <Secao tom="white">
+    <Titulo texto="Nesta prévia, cada documento abre a página inicial do site oficial.">Documentos oficiais</Titulo>
+    <ul class="files">
+      {documentos.map((d) => <li><a href={d.url} target="_blank" rel="noopener"><Icon nome="file-text" /><span><strong>{d.titulo}</strong><span>{d.descricao}</span></span><Icon nome="external-link" class="i out" /></a></li>)}
+    </ul>
+  </Secao>
+</Base>

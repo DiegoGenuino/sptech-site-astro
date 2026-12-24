@@ -1,0 +1,13 @@
+---
+import Mosaico from './Mosaico.astro';
+import Icon from './Icon.astro';
+import { ATALHOS, linha } from '../lib/mosaico';
+interface Props { itens: { titulo: string; legenda: string; href: string }[] }
+const { itens } = Astro.props;
+const TONS = ['teal', 'yellow', 'red', 'navy'];
+---
+<ul class="atalhos">
+  {itens.map((a, i) => (
+    <li><a class={`atalho tone-${TONS[i]}`} href={a.href}><Mosaico {...linha(104, ATALHOS[i])} /><span class="atalho-title">{a.titulo}</span><span class="atalho-cap">{a.legenda}</span><span class="notch" aria-hidden="true"><span class="dot"><Icon nome="arrow-right" /></span></span></a></li>
+  ))}
+</ul>

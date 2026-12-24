@@ -1,0 +1,9 @@
+{
+  "icone": "map-pin",
+  "titulo": "Endereço",
+  "linhas": [
+    "Rua Haddock Lobo, 595",
+    "São Paulo, SP"
+  ],
+  "ordem": 4
+}

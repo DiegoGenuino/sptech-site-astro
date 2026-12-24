@@ -1,0 +1,29 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Secao from '../components/Secao.astro';
+import Titulo from '../components/Titulo.astro';
+import Cabecalho from '../components/Cabecalho.astro';
+import Destaque from '../components/Destaque.astro';
+import Botao from '../components/Botao.astro';
+
+const { etapas, horarios } = (await getEntry('estagio', 'estagio'))!.data;
+---
+<Base titulo="Estágio">
+  <Secao>
+    <Cabecalho texto="São 18 meses de estágio remunerado garantido em empresas parceiras.">Como funciona o <Destaque>estágio</Destaque></Cabecalho>
+    <ol class="stages">
+      {etapas.map((e, i) => <li class="stage"><i class={`stage-art a${(i % 3) + 1}`}></i><div><h2>{e.titulo}</h2><p class="strong">{e.quando}</p><p>{e.texto}</p></div></li>)}
+    </ol>
+  </Secao>
+  <Secao tom="white">
+    <Titulo texto="Eles mudam conforme o curso avança, para caber o estágio.">Horários das aulas</Titulo>
+    {horarios.map((h) => (
+      <Fragment>
+        <h3>{h.curso}</h3>
+        <ul class="hours">{h.linhas.map((l) => <li><strong>{l.periodo}</strong><span>{l.horario}</span><span>{l.situacao}</span></li>)}</ul>
+      </Fragment>
+    ))}
+    <div class="actions"><Botao href="/empresas-parceiras" estilo="primary">Ver empresas parceiras</Botao><Botao href="/mensalidades">Ver mensalidades</Botao></div>
+  </Secao>
+</Base>

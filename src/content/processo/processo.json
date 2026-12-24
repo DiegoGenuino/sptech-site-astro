@@ -1,0 +1,104 @@
+{
+  "aviso": {
+    "titulo": "As inscrições para começar em janeiro estão encerradas.",
+    "texto": "Para começar em julho de 2027, entre na lista de interessados. As inscrições costumam abrir em abril (ADS e Ciência da Computação) e em setembro (os três cursos)."
+  },
+  "requisitos": [
+    {
+      "icone": "graduation-cap",
+      "texto": "Para se inscrever: ensino médio concluído ou no último semestre."
+    },
+    {
+      "icone": "check",
+      "texto": "Para passar: pelo menos 750 pontos no total, conforme as vagas."
+    },
+    {
+      "icone": "file-text",
+      "texto": "Com média 500 no ENEM de 2024 ou 2025, você vai direto para a 2ª fase."
+    }
+  ],
+  "fases": [
+    {
+      "peso": 25,
+      "titulo": "Conhecimentos gerais",
+      "texto": "30 questões em 90 minutos, no vestibular presencial. Nota de corte: 500."
+    },
+    {
+      "peso": 15,
+      "titulo": "Conhecimentos específicos",
+      "texto": "15 questões de lógica e tecnologia em 60 minutos. Nota de corte: 500."
+    },
+    {
+      "peso": 60,
+      "titulo": "Dinâmica de grupo e redação",
+      "texto": "Redação de pelo menos 200 palavras e dinâmica de grupo, presenciais."
+    }
+  ],
+  "tituloDatas": "Datas para quem começa em 2027",
+  "resumoDatas": "Calendário do 1º semestre, como está no edital.",
+  "datas": [
+    {
+      "etapa": "Inscrições",
+      "quando": "1º de setembro a 13 de novembro de 2026"
+    },
+    {
+      "etapa": "Provas e redação",
+      "quando": "15 de setembro a 3 de dezembro de 2026"
+    },
+    {
+      "etapa": "Dinâmica de grupo",
+      "quando": "5 a 17 de dezembro de 2026"
+    },
+    {
+      "etapa": "Lista da 1ª chamada",
+      "quando": "Já publicada no site"
+    },
+    {
+      "etapa": "Matrícula presencial",
+      "quando": "19 a 21 de janeiro de 2027"
+    },
+    {
+      "etapa": "2ª chamada, se houver vaga",
+      "quando": "Resultado até 25 de janeiro e matrícula em 27 de janeiro de 2027"
+    }
+  ],
+  "enderecoMatricula": "A matrícula é presencial, na Rua Haddock Lobo, 595. Leve os originais.",
+  "documentos": [
+    {
+      "icone": "id-card",
+      "titulo": "Documento de identidade",
+      "texto": "RG, CIN ou RNE. Estrangeiros levam também o passaporte."
+    },
+    {
+      "icone": "id-card",
+      "titulo": "CPF",
+      "texto": "O cartão ou um documento que mostre o número."
+    },
+    {
+      "icone": "house",
+      "titulo": "Comprovante de endereço",
+      "texto": "Dos últimos 3 meses, no seu nome, dos pais ou do cônjuge."
+    },
+    {
+      "icone": "graduation-cap",
+      "titulo": "Ensino médio",
+      "texto": "Histórico escolar e certificado de conclusão."
+    },
+    {
+      "icone": "shield",
+      "titulo": "Certificado militar",
+      "texto": "Para homens."
+    },
+    {
+      "icone": "users",
+      "titulo": "Responsável",
+      "texto": "RG e CPF do pai, mãe ou responsável, mesmo se você for maior."
+    },
+    {
+      "icone": "file-text",
+      "titulo": "Boletim do ENEM impresso",
+      "texto": "Só para quem entrou com a nota do ENEM."
+    }
+  ],
+  "prouni": "Quem é pré-selecionado pelo ProUni também faz o processo seletivo da SPTech, com as mesmas três fases. As datas chegam por e-mail e não podem ser remarcadas. A falta de qualquer documento cancela o ingresso."
+}

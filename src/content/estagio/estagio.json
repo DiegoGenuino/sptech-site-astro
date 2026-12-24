@@ -1,0 +1,66 @@
+{
+  "etapas": [
+    {
+      "titulo": "Você só estuda",
+      "quando": "ADS: 1º semestre · CC e IA: 1º ano",
+      "texto": "Aulas das 10h às 16h, com bolsa de 100% na mensalidade."
+    },
+    {
+      "titulo": "Você começa o estágio",
+      "quando": "ADS: a partir do 2º semestre · CC e IA: a partir do 2º ano",
+      "texto": "As aulas passam para o fim da tarde ou para a noite."
+    },
+    {
+      "titulo": "A empresa paga a bolsa",
+      "quando": "Todo mês, direto para você",
+      "texto": "O valor é definido pela empresa. Veja as faixas médias na página de mensalidades."
+    }
+  ],
+  "horarios": [
+    {
+      "curso": "Análise e Desenvolvimento de Sistemas",
+      "linhas": [
+        {
+          "periodo": "1º semestre",
+          "horario": "10h às 16h",
+          "situacao": "Só estudos"
+        },
+        {
+          "periodo": "2º e 3º semestres",
+          "horario": "16h30 às 20h30",
+          "situacao": "Com estágio"
+        },
+        {
+          "periodo": "4º e 5º semestres",
+          "horario": "18h às 22h",
+          "situacao": "Com estágio"
+        }
+      ]
+    },
+    {
+      "curso": "Ciência da Computação e IA em Sistemas de Informação",
+      "linhas": [
+        {
+          "periodo": "1º ano",
+          "horario": "10h às 16h",
+          "situacao": "Só estudos"
+        },
+        {
+          "periodo": "2º ano",
+          "horario": "16h30 às 20h30",
+          "situacao": "Com estágio"
+        },
+        {
+          "periodo": "3º ano",
+          "horario": "18h às 22h",
+          "situacao": "Com estágio"
+        },
+        {
+          "periodo": "4º ano",
+          "horario": "19h às 22h",
+          "situacao": "Trabalhando na área"
+        }
+      ]
+    }
+  ]
+}

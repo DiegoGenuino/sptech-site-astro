@@ -1,0 +1,17 @@
+{
+  "nome": "Inteligência Artificial em Sistemas de Informação",
+  "nomeCurto": "IA em Sistemas de Informação",
+  "selo": "Bacharelado · 4 anos",
+  "resumo": "Para usar IA nos negócios, sem precisar ser programador full stack.",
+  "inicioEstagio": "Estágio a partir do 2º ano",
+  "semestres": "eessssaa",
+  "cor": "rose",
+  "imagem": "/img/mosaico-ia.jpg",
+  "imagemAlt": "Dois alunos de Inteligência Artificial no mosaico da SPTech",
+  "diploma": "Bacharelado",
+  "duracao": "4 anos",
+  "quandoEstagio": "No 2º ano",
+  "valorNoEstagio": "R$ 2.468,00",
+  "preparaPara": "Projetos de inovação, análise de negócios, marketing com IA, automação",
+  "ordem": 3
+}

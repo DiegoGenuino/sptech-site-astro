@@ -1,0 +1,17 @@
+{
+  "nome": "Análise e Desenvolvimento de Sistemas",
+  "nomeCurto": "ADS",
+  "selo": "Tecnólogo · 2 anos e meio",
+  "resumo": "Para programar e entrar mais cedo no mercado.",
+  "inicioEstagio": "Estágio a partir do 2º semestre",
+  "semestres": "esssa",
+  "cor": "teal",
+  "imagem": "/img/mosaico-ads.jpg",
+  "imagemAlt": "Dois alunos de Análise e Desenvolvimento de Sistemas no mosaico da SPTech",
+  "diploma": "Tecnólogo",
+  "duracao": "2 anos e meio",
+  "quandoEstagio": "No 2º semestre",
+  "valorNoEstagio": "R$ 1.808,00",
+  "preparaPara": "Programação full stack, análise de sistemas, processos e automação",
+  "ordem": 1
+}
