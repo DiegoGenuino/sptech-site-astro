@@ -205,7 +205,7 @@ h3,.h3{font-size:clamp(1.5rem,1.3rem + .6vw,1.9375rem);font-weight:400;line-heig
 .partners{display:grid;gap:1rem}
 .partners.four{grid-template-columns:repeat(4,minmax(0,1fr))}
 .partners.five{grid-template-columns:repeat(5,minmax(0,1fr))}
-.partner{display:grid;place-items:center;min-height:7rem;background:#fff;border-radius:16px;box-shadow:var(--shadow)}
+.partner{display:grid;place-items:center;min-height:7rem;background:#fff;border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
 .partner.c0{border-top-left-radius:56px}.partner.c1{border-top-right-radius:56px}.partner.c2{border-bottom-right-radius:56px}.partner.c3{border-bottom-left-radius:56px}
 .partner img{width:min(168px,92%);height:auto;aspect-ratio:168/80}
 
