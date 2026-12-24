@@ -456,3 +456,8 @@ tr>:last-child{border-radius:0 16px 16px 0}
   .anim .reveal.go{animation:reveal .6s var(--ease) var(--d,0ms) both}
   @keyframes reveal{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 }
+
+/* rótulo da abertura em uma linha só nos celulares */
+@media (max-width:499px){
+  .pill{font-size:min(.875rem,calc(3.5vw * var(--scale,1)));letter-spacing:.04em;padding:.45rem .85rem}
+}
