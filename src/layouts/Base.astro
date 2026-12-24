@@ -25,7 +25,7 @@ const nomeDoSite = 'Proposta não oficial de site para a SPTech';
     // antes de desenhar a página: contraste, tamanho da letra e, se houver animação, esconder o que vai entrar
     (function () {
       var r = document.documentElement, c, l;
-      try { c = localStorage.getItem('contraste'); l = parseFloat(localStorage.getItem('letra')); } catch (e) {}
+      try { c = localStorage.getItem('contraste'); l = parseFloat(localStorage.getItem('tamanho-letra')); } catch (e) {}
       if (c ? c === '1' : matchMedia('(prefers-contrast: more)').matches) r.classList.add('hc');
       if (l >= 0.9 && l <= 1.4) r.style.setProperty('--scale', l);
       // tela estreita já começa com o botão de menu, antes de o script carregar

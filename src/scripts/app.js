@@ -36,7 +36,7 @@
     });
   });
 
-  var size = SIZES.indexOf(parseFloat(load('letra')));
+  var size = SIZES.indexOf(parseFloat(load('tamanho-letra')));
   if (size < 0) size = 1;
   function setSize() {
     root.style.setProperty('--scale', SIZES[size]);
@@ -50,7 +50,7 @@
   all('[data-size]').forEach(function (b) {
     b.addEventListener('click', function () {
       size = Math.max(0, Math.min(SIZES.length - 1, size + Number(b.getAttribute('data-size'))));
-      save('letra', SIZES[size]); setSize();
+      save('tamanho-letra', SIZES[size]); setSize();
     });
   });
 

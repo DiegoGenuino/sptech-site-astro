@@ -115,10 +115,43 @@
     });
   }
 
+  // grade da abertura: quadrados ganham cor ao acaso, só enquanto ela está na tela
+  var COLORS = ['m-teal', 'm-yellow', 'm-red'];
+  var beat = null, lit = {};
+  function light() {
+    var svg = document.querySelector('.pixels');
+    var box = svg.getBoundingClientRect();
+    var wait = 500;
+    if (!document.hidden && box.width && box.bottom > 0 && box.top < window.innerHeight) {
+      // só sorteia o que está visível: a faixa é cortada nas laterais (celular) ou em cima (telas largas)
+      var scale = Math.max(box.width / 1440, box.height / 192);
+      var wide = box.width / scale;
+      var cols = Math.floor(wide / 24);
+      var col = Math.ceil((1440 - wide) / 48) + Math.floor(Math.random() * cols);
+      var top = Math.max(1, Math.ceil((192 - box.height / scale) / 24));
+      var row = top + Math.floor(Math.random() * (7 - top));
+      var key = col + ':' + row;
+      if (!lit[key]) {
+        var cell = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+        cell.setAttribute('class', 'px-lit ' + COLORS[Math.floor(Math.random() * COLORS.length)]);
+        cell.setAttribute('x', col * 24);
+        cell.setAttribute('y', row * 24);
+        cell.setAttribute('width', 24.5);
+        cell.setAttribute('height', 24.5);
+        cell.addEventListener('animationend', function () { cell.remove(); delete lit[key]; });
+        lit[key] = true;
+        svg.appendChild(cell);
+      }
+      wait = Math.max(160, 7000 / cols);
+    }
+    beat = setTimeout(light, wait);
+  }
+
   // arma as animações de um trecho da página; cada uma roda quando aparece na tela
   function play(scope) {
     if (!enabled()) return;
     root.classList.add('anim');
+    if (!beat && document.querySelector('.pixels')) beat = setTimeout(light, 600);
     if (!observer) observer = new IntersectionObserver(seen, { rootMargin: '0px 0px -8% 0px', threshold: 0.2 });
     free.hl = free.meter = 0;
     var targets = list(scope, TARGETS);
@@ -138,6 +171,10 @@
     if (observer) observer.disconnect();
     observer = null;
     root.classList.remove('anim');
+    clearTimeout(beat);
+    beat = null;
+    lit = {};
+    list(document, '.px-lit').forEach(function (c) { c.remove(); });
     list(document, TARGETS).forEach(reset);
   }
   if (reduce.addEventListener) reduce.addEventListener('change', function () { if (reduce.matches) stop(); });
