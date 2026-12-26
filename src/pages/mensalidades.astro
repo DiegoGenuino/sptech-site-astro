@@ -12,9 +12,9 @@ const paineis = (await getCollection('mensalidades')).sort((a, b) => a.data.orde
 const colunas = ['Quando', 'Mensalidade cheia', 'Você paga', 'Bolsa estágio que a empresa paga'];
 const lateral = coluna(96, [['n', '0/0/0/96'], ['y', '48'], ['t', '96/0/0/0']]);
 ---
-<Base titulo="Mensalidades">
+<Base titulo="Mensalidades" descricao="Valores das mensalidades e da bolsa de cada curso da São Paulo Tech School.">
   <Secao>
-    <Cabecalho texto="Escolha o curso. Os valores são os de 2026, como o site da SPTech mostra hoje."><Destaque>Mensalidades</Destaque></Cabecalho>
+    <Cabecalho texto="Escolha o curso. Os valores são os de 2026."><Destaque>Mensalidades</Destaque></Cabecalho>
     <div class="tabs" role="tablist" aria-label="Curso">
       {paineis.map((p, i) => <button type="button" role="tab" id={`aba-${p.id}`} aria-controls={`painel-${p.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? undefined : -1}>{p.data.aba}</button>)}
     </div>

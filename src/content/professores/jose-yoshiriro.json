@@ -1,0 +1,12 @@
+{
+  "nome": "José Yoshiriro",
+  "cargo": "Professor Titular e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/jose-yoshiriro.jpg",
+  "bio": [
+    "É professor na SPTech desde 2014.",
+    "Atua profissionalmente com desenvolvimento de software desde 2002, mas programa desde 1994. Atuou na criação e/ou manutenção de sistemas usados em empresas como TJE-PA, BrasilPrev, Rico, Caixa Econômica Federal, DETRAN-PA, BASA, Citibank, American Red Cross (EUA) e OneBlood (EUA). Também colaborou com os projetos open source Struts 2, Grails e Hibernate Validator (é o criador do validador de endereço de Bitcoin). Suas linguagens de programação favoritas são Java, Python, Kotlin, JavaScript, Groovy e Go. É professor desde 2003, atuando como instrutor em vários cursos de programação. Como docente em nível superior, já trabalhou para: UAB/IFPA; Faculdade Ipiranga e FIAP. Palestrou em diversos eventos de tecnologia, como na Virada Tecnológica de São Paulo 2017, nos TDC São Paulo de 2014, 2015, 2017 e 2019 e no FISL de 2015. Frequentemente é convidado para palestrar em empresas e instituições de ensino.",
+    "Yoshi possui graduação em Sistemas de Informação, pela IESAM – Instituto de Estudos Superiores da Amazônia, especialização em Engenharia de Sistemas, pela ESAB – Escola Superior Aberta do Brasil e mestrado pela Universidade de São Paulo (USP). Publicou vários artigos sobre programação nas revistas Mundo Java e GroovyMag (EUA). É autor dos livros “Spock framework: Testes automatizados ágeis para Java e REST” e “Deixe seu código limpo e brilhante: Desmistificando Clean Code com Java e Python”, ambos publicados pela Casa do Código. Possui as certificações internacionais OCUP Fundamental, SCBCD 5, SCWCD 5, SCJP 6 e SOA Suite 11g Certified Implementation Specialist."
+  ],
+  "ordem": 23
+}

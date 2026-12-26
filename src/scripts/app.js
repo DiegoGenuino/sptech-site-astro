@@ -118,6 +118,24 @@
   if (wide.addEventListener) wide.addEventListener('change', syncFaq);
   syncFaq();
 
+  // corpo docente: a biografia abre em uma janela; fecha no X, fora dela ou com Esc
+  function fade(t) { t.classList.toggle('mais', t.scrollHeight - t.scrollTop - t.clientHeight > 4); }
+  all('[data-bio]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var d = document.getElementById(b.getAttribute('data-bio'));
+      root.classList.add('locked');
+      d.showModal();
+      var card = d.querySelector('.bio-card'), t = d.querySelector('.bio-texto');
+      card.scrollTop = 0; t.scrollTop = 0; fade(t);
+    });
+  });
+  all('dialog.bio').forEach(function (d) {
+    var t = d.querySelector('.bio-texto');
+    d.addEventListener('click', function (e) { if (e.target === d || e.target.closest('.bio-x')) d.close(); });
+    d.addEventListener('close', function () { root.classList.remove('locked'); });
+    t.addEventListener('scroll', function () { fade(t); });
+  });
+
   window.addEventListener('resize', fit);
   setSize();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);

@@ -3,7 +3,7 @@
 (function () {
   var root = document.documentElement;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var REVEAL = '.atalhos>li,.courses>li,.steps>li,.stages>li,.teach-grid>li,.phases>li,.grads>li,.years>li,.contacts>li';
+  var REVEAL = '.atalhos>li,.courses>li,.steps>li,.stages>li,.teach-grid>li,.phases>li,.grads>li,.years>li,.contacts>li,.profs>li';
   var TARGETS = '.hl,.meter,[data-roll],' + REVEAL;
   var observer = null;
   var free = { hl: 0, meter: 0 }; // quando a fila de cada tipo fica livre (ms)

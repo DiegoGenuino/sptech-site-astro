@@ -9,9 +9,9 @@ import { emOrdem } from '../lib/conteudo';
 
 const parceiras = await emOrdem('parceiras');
 ---
-<Base titulo="Empresas parceiras">
+<Base titulo="Empresas parceiras" descricao="As empresas parceiras de estágio da São Paulo Tech School.">
   <Secao>
-    <Cabecalho texto="Estas são as empresas que o site da SPTech apresenta como parceiras."><span data-roll>{parceiras.length}</span> empresas <Destaque>parceiras</Destaque></Cabecalho>
+    <Cabecalho texto="Conheça as empresas parceiras da SPTech."><span data-roll>{parceiras.length}</span> empresas <Destaque>parceiras</Destaque></Cabecalho>
     <Parceiras itens={parceiras} colunas="five" />
   </Secao>
   <Secao tom="teal">

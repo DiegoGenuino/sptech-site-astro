@@ -1,0 +1,12 @@
+{
+  "nome": "Vanderson Bossi",
+  "cargo": "Professor Titular e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/vanderson-bossi.jpg",
+  "bio": [
+    "Atua como docente em disciplinas ligadas ao desenvolvimento de software, ciência de dados e engenharia de sistemas.",
+    "Com mais de 15 anos de experiência profissional, atuou em empresas como Accenture e Stefanini IT Solutions, desenvolvendo aplicações e arquiteturas de software com foco em soluções robustas e inovadoras, utilizando tecnologias como Java, Python, Spring Boot e AWS. Também exerceu o papel de consultor em engenharia de software, além de lecionar em diversas instituições de ensino, sempre integrando a prática de mercado com uma didática eficaz.",
+    "Vanderson possui mestrado e está concluindo seu doutorado, ambos em Ensino de Ciências, pela Universidade Cruzeiro do Sul, com pesquisas voltadas ao uso de tecnologia, Python e pensamento computacional na educação. Tem especialização em Engenharia de Software, pela Faculdade Impacta e graduação em Informática, pelo IESA. Possui certificações relevantes, como AWS Certified Cloud Practitioner e IBM Design Thinking, e participa de iniciativas educacionais e sociais, como o programa Impactar e a Olimpíada Brasileira de Robótica."
+  ],
+  "ordem": 29
+}

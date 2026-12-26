@@ -1,0 +1,12 @@
+{
+  "nome": "Julia Lima",
+  "cargo": "Professora Assistente e Líder Pedagógica",
+  "grupo": "equipe",
+  "foto": "/img/professores/julia-lima.jpg",
+  "bio": [
+    "Desde 2020, integra o corpo docente da SPTech como professora assistente, ministrando disciplinas como Pesquisa e Inovação, Análise de Sistemas e Modelagem de Processos. Atua também no aprimoramento contínuo das práticas de ensino.",
+    "Paralelamente, desenvolve projetos estratégicos para a própria instituição, focados na melhoria e evolução de sistemas acadêmicos e institucionais. Suas atividades incluem o desenvolvimento de soluções para otimização de processos, análise de sistemas, integração de dados e garantia da qualidade de software, sempre alinhadas às necessidades da SPTech.",
+    "Julia possui graduação em Análise e Desenvolvimento de Sistemas e pós-graduação em Gestão e Liderança em Tecnologia, ambas pela SPTech. Essa base acadêmica sólida, somada à experiência prática, reforça seu papel como facilitadora no ensino e no desenvolvimento de soluções que unem teoria e prática em ambientes acadêmicos e tecnológicos."
+  ],
+  "ordem": 30
+}

@@ -1,0 +1,12 @@
+---
+// mosaico no canto da foto (três formas em L), com quatro combinações de cor que se revezam
+interface Props { i: number }
+const { i } = Astro.props;
+const cores = [['yellow', 'teal', 'red'], ['teal', 'red', 'yellow'], ['red', 'yellow', 'teal'], ['navy', 'teal', 'yellow']];
+const [quadrado, quarto, circulo] = cores[i % cores.length];
+---
+<svg class="cantinho" viewBox="0 0 112 112" aria-hidden="true">
+  <circle class={`m-${circulo}`} cx="84" cy="28" r="28" />
+  <path class={`m-${quarto}`} d="M56 56V112H0A56 56 0 0 1 56 56Z" />
+  <path class={`m-${quadrado}`} d="M56 56H112V112H56Z" />
+</svg>

@@ -1,0 +1,12 @@
+{
+  "nome": "Giuliana Miniguitti",
+  "cargo": "Professora Titular e Líder Pedagógica",
+  "grupo": "equipe",
+  "foto": "/img/professores/giuliana-miniguitti.jpg",
+  "bio": [
+    "Leciona disciplinas de Algoritmos, Linguagem de Programação, Estrutura de Dados e Cálculo Computacional e Estatística na SPTech.",
+    "Atua na área de Tecnologia da Informação desde 2016, especializou-se em back-end e hoje atua como Engenheira de Software na SPTech Consulting, trabalhando com desenvolvimento de sistemas, arquitetura de software e integração de dados. Ao longo de sua carreira, participou de projetos para empresas como Latam Airlines, Matrix e Stefanini, desenvolvendo soluções voltadas para as áreas financeira, de inteligência de mercado e sistemas corporativos.",
+    "Giuliana possui mestrado, pela Universidade de São Paulo (USP), onde pesquisou o uso da Inteligência Artificial e de jogos na formação de profissionais de TI. Também possui pós-graduação em Gestão e Liderança em Tecnologia, pela SPTech e graduação em Análise e Desenvolvimento de Sistemas, pela mesma instituição. Atualmente, cursa um MBA em Arquitetura de Software, aprofundando seus conhecimentos em tecnologia e inovação."
+  ],
+  "ordem": 22
+}

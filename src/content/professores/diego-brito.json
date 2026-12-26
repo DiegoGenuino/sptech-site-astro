@@ -1,0 +1,12 @@
+{
+  "nome": "Diego Brito",
+  "cargo": "Professor Titular e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/diego-brito.jpg",
+  "bio": [
+    "Leciona nos cursos de ADS e CCO da SPTech, com foco em programação, web e sistemas distribuídos. Criador do bootcamp de React da SPTech, voltado à formação prática em tecnologias modernas.",
+    "Há 6 anos coordena a Fábrica de Software na SPTech Consulting, integrando projetos acadêmicos e profissionais com empresas como LATAM Airlines e Matrix Energia.",
+    "Diego possui mestrado pela Universidade de São Paulo (USP), com pesquisa sobre metodologias educacionais inovadoras, tem especialização em desenvolvimento Java, arquitetura de software e práticas DevOps. Possui pós-graduação em Tecnologias Web e graduação em ADS, pela SPTech."
+  ],
+  "ordem": 17
+}

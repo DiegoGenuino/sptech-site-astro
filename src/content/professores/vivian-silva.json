@@ -1,0 +1,12 @@
+{
+  "nome": "Vivian Silva",
+  "cargo": "Professora Titular e Líder Pedagógica",
+  "grupo": "equipe",
+  "foto": "/img/professores/vivian-silva.jpg",
+  "bio": [
+    "Analista de Sistemas na área Operacional, responsável pelo Ambiente Virtual de Aprendizado e Líder Pedagógica da SPTech.",
+    "Como Analista, Vivian implementa relatórios de SQL Server e MySQL Server, identifica as necessidades da organização e colabora com os processos internos. No AVA, o Moodle é a principal ferramenta acadêmica para realização de avaliações e disponibilidade de conteúdo aos alunos.",
+    "Vivian possui pós-graduação em Banco de Dados e Business Intelligence, pela faculdade Cruzeiro do Sul e mestrado pela Universidade de São Paulo (USP)."
+  ],
+  "ordem": 14
+}

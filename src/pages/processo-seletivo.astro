@@ -15,7 +15,7 @@ const enfeites: [Cor, string][] = [['t', '0/0/0/96'], ['y', '48'], ['r', '0/0/48
 const lateral = coluna(68, [['n', '0/0/0/68'], ['y', '34'], ['t', '68/0/0/0']]);
 const MARCADORES = 20;
 ---
-<Base titulo="Processo seletivo">
+<Base titulo="Processo seletivo" descricao="Fases, datas e documentos do processo seletivo gratuito da São Paulo Tech School.">
   <Secao>
     <Cabecalho texto="São três fases, e é preciso passar em todas. O processo é gratuito, da inscrição à matrícula.">Como entrar na <Destaque>SPTech</Destaque></Cabecalho>
     <aside class="notice">
@@ -41,7 +41,7 @@ const MARCADORES = 20;
   <Secao tom="white">
     <Titulo texto={d.resumoDatas}>{d.tituloDatas}</Titulo>
     <ul class="dates">{d.datas.map((x) => <li><strong>{x.etapa}</strong><span>{x.quando}</span></li>)}</ul>
-    <div class="actions"><Botao href="https://sptech.school/" externo>Ver aprovados no site oficial</Botao></div>
+    <div class="actions"><Botao href="https://sptech.school/" externo>Ver lista de aprovados</Botao></div>
   </Secao>
   <Secao>
     <Titulo texto={d.enderecoMatricula}>Documentos para a matrícula</Titulo>

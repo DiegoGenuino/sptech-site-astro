@@ -1,0 +1,12 @@
+{
+  "nome": "Eduardo Verri",
+  "cargo": "Professor Titular e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/eduardo-verri.jpg",
+  "bio": [
+    "Como líder técnico da SPTech na área de infraestrutura é o responsável por toda arquitetura em nuvem da faculdade, que desponta em inovação no ensino com seus laboratórios em AWS e Azure. Atualmente leciona as matérias de Cálculo Computacional e Estatística, Computação e Sistemas Distribuídos, Sistemas Operacionais, Sistemas IoT e Arquitetura de Sistemas em Nuvem. Além de orientar trabalhos de conclusão de curso para os bacharelados de Ciência da Computação.",
+    "Possui experiência industrial na área de engenharia de processos com foco em melhoria de processos. Em 2017 entrou para a SPTech atuando inicialmente como gestor de projetos para a consultoria da faculdade. Desde então trabalhou com qualidade de software, como líder técnico de qualidade, gerenciamento de usuários e licenças e infraestrutura. Responsável pelos projetos internos e controle da produção, principalmente com enfoque em Azure.",
+    "Eduardo tem graduação em Engenharia Mecânica, pela Universidade do Estado de Santa Catarina e mestrado, pela Universidade Presbiteriana Mackenzie. O foco do seu mestrado é o impacto da Internet das Coisas (IoT) no desempenho da cadeia de suprimentos e empresas sob a óptica dos custos de transação. Publicou artigos e trabalhos em congressos sobre Gestão Operacional."
+  ],
+  "ordem": 19
+}

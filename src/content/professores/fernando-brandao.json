@@ -1,0 +1,12 @@
+{
+  "nome": "Fernando Brandão",
+  "cargo": "Diretor de Operações e Líder Pedagógico",
+  "grupo": "direcao",
+  "foto": "/img/professores/fernando-brandao.jpg",
+  "bio": [
+    "No campo acadêmico leciona as disciplinas de Pesquisa e Inovação e Tecnologia da Informação na SPTech.",
+    "Possui mais de 30 anos de experiência atuando como executivo de tecnologia em empresas dos segmentos de Desenvolvimento de Software, Serviços de TI e CRM. Possui grande experiência em estruturação e gestão de equipes, projetos de implantação, gestão de sistemas de missão crítica e pesquisa de novas tecnologias relacionadas a Big Data e IoT.",
+    "Fernando possui graduação em Processamento de Dados e mestrado pela Universidade de São Paulo (USP), também possui MBA em Gestão de Projetos, pela Fundação Getulio Vargas e pós-graduação em Big Data e Analytics, pela FIAP."
+  ],
+  "ordem": 5
+}

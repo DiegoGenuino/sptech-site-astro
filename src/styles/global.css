@@ -1,4 +1,4 @@
-/* SPTech, proposta não oficial. Cores e medidas do design system (Figma, página "Design system"). */
+/* SPTech. Cores e medidas do design system (Figma, página "Design system"). */
 :root{
   color-scheme:light;
   --bg:#f8f9fb; --surface:#ffffff; --soft:#eef1f6; --ink:#13213f; --ink2:#3d4763; --muted:#646c83; --line:#e3e7ef;
@@ -216,7 +216,9 @@ h3,.h3{font-size:clamp(1.5rem,1.3rem + .6vw,1.9375rem);font-weight:400;line-heig
 .pills{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
 .pills a{display:flex;align-items:center;min-height:3.25rem;padding:0 1.5rem;border-radius:99rem;background:rgba(255,255,255,.12);text-decoration:none;font-weight:600}
 .pills a:hover{background:rgba(255,255,255,.2)}
-.foot .disclaimer{margin-top:1.5rem;font-size:1.125rem}
+.pills a[aria-current="page"]{background:#f8f9fb;color:#13213f}
+.hc .pills a[aria-current="page"]{background:#ffd400;color:#000}
+.foot .credito{margin-top:2rem;font-size:.9375rem;color:var(--on-dark2)}
 
 /* como ensinamos */
 .wide{width:100%;height:clamp(8rem,14vw,11rem);object-fit:cover;border-radius:44px;margin-bottom:1.25rem}
@@ -340,6 +342,84 @@ tr>:last-child{border-radius:0 16px 16px 0}
 .files a span span{font-size:1rem;color:var(--ink2)}
 .files a:hover strong{text-decoration:underline}
 
+/* corpo docente */
+.intro-mais{max-width:44rem;margin-top:-1.25rem;color:var(--ink2)}
+.grupo{margin-top:3.5rem}
+.grupo-titulo{font-size:clamp(1.75rem,1.4rem + 1vw,2.25rem);margin-bottom:1.5rem}
+.profs{display:grid;gap:1.5rem}
+.profs.direcao{grid-template-columns:repeat(3,minmax(0,1fr))}
+.profs.equipe{grid-template-columns:repeat(4,minmax(0,1fr))}
+/* canto do cartão = canto da foto + 12px de espaço */
+.prof{--foto-grande:128px;--foto:32px;position:relative;display:flex;flex-direction:column;background:var(--surface);box-shadow:var(--shadow);padding:12px;
+  border-radius:44px calc(var(--foto-grande) + 12px) 44px 44px;transition:transform .2s ease}
+.direcao .prof:nth-child(3n+2),.equipe .prof:nth-child(even){border-radius:calc(var(--foto-grande) + 12px) 44px 44px 44px}
+.equipe .prof{--foto-grande:96px}
+.prof:hover{transform:translateY(-4px)}
+.prof:has(button:focus-visible){outline:3px solid var(--teal);outline-offset:3px}
+.hc .prof:has(button:focus-visible){outline-color:#ffd400}
+.prof-foto{position:relative;aspect-ratio:1;overflow:hidden;border-radius:var(--foto) var(--foto-grande) var(--foto) var(--foto)}
+.direcao .prof:nth-child(3n+2) .prof-foto,.equipe .prof:nth-child(even) .prof-foto{border-radius:var(--foto-grande) var(--foto) var(--foto) var(--foto)}
+.prof-foto img,.bio-foto img{width:100%;height:100%;object-fit:cover}
+.cantinho{position:absolute;right:0;bottom:0;width:28.5%;height:auto}
+.prof-texto{padding:1rem .75rem .5rem}
+.prof h3{font-size:1.5rem;font-weight:400;line-height:1.2}
+.equipe .prof h3{font-size:1.25rem}
+.prof h3 button{font-weight:inherit;line-height:inherit;text-align:left}
+.prof h3 button:focus-visible{outline:none}
+.prof h3 button::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.prof-texto p{margin-top:.35rem;font-size:1rem;color:var(--ink2);line-height:1.35}
+.vinculo{display:block;max-width:56rem;font-size:clamp(1.375rem,1.1rem + .9vw,2rem);line-height:1.3}
+.falas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(24rem,100%),1fr));gap:1.25rem}
+.falas figure{display:flex;flex-direction:column;justify-content:space-between;gap:1.25rem;background:var(--surface);border-radius:44px;padding:2rem;box-shadow:var(--shadow)}
+.falas blockquote{margin:0}
+.falas figcaption{display:grid;font-size:1rem}
+.falas figcaption span{color:var(--ink2)}
+
+/* biografia */
+.bio{padding:0;border:0;background:none;color:var(--ink);width:min(70rem,calc(100vw - 3rem));max-width:none;max-height:none;overflow:visible}
+.bio::backdrop{background:rgba(12,23,48,.72)}
+.hc .bio::backdrop{background:rgba(0,0,0,.85)}
+.bio-caixa{position:relative}
+.bio-card{display:flex;gap:3rem;background:var(--surface);border-radius:140px 44px 44px 44px;padding:12px;max-height:calc(100vh - 3rem);max-height:calc(100dvh - 3rem);overflow:hidden}
+.hc .bio-card{border:1px solid var(--line)}
+.bio-foto{position:relative;flex:none;align-self:flex-start;width:380px;aspect-ratio:380/420;overflow:hidden;border-radius:128px 32px 32px 32px}
+.bio-info{display:flex;flex-direction:column;flex:1;min-width:0;min-height:0;padding:2.5rem 2rem .75rem 0}
+.bio-info h2{font-size:2rem;font-weight:400;line-height:1.2;padding-right:3rem}
+.bio-cargo{margin-top:.5rem;color:var(--ink2)}
+.bio-texto{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;margin-top:1.5rem;padding:0 .5rem 1.5rem 0;font-size:1.1875rem;line-height:1.5}
+.bio-texto p+p{margin-top:1.1em}
+.bio-texto.mais{-webkit-mask-image:linear-gradient(#000 calc(100% - 4rem),transparent);mask-image:linear-gradient(#000 calc(100% - 4rem),transparent)}
+.bio-x{position:absolute;right:12px;top:12px;z-index:2;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--soft)}
+.hc .bio-x{background:#ffd400;color:#000}
+
+@media (max-width:1100px){
+  .profs.equipe{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:859px){
+  .profs.direcao,.profs.equipe{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+  .direcao .prof{--foto-grande:96px}
+  .equipe .prof{--foto-grande:80px}
+  .bio{width:min(30rem,calc(100vw - 1.5rem))}
+  .bio-card{display:block;overflow:auto;overscroll-behavior:contain;max-height:calc(100vh - 1.5rem);max-height:calc(100dvh - 1.5rem);border-radius:96px 40px 40px 40px}
+  .bio-foto{width:100%;aspect-ratio:342/320;border-radius:84px 28px 28px 28px}
+  .bio-foto .cantinho{width:23%}
+  .bio-info{display:block;padding:1.25rem .75rem 1rem}
+  .bio-info h2{font-size:1.75rem;padding-right:0}
+  .bio-texto{overflow:visible;margin-top:1.25rem;padding:0}
+  .bio-texto.mais{-webkit-mask-image:none;mask-image:none}
+  .bio-x{width:56px;height:56px;right:20px;top:20px}
+}
+@media (max-width:599px){
+  .profs.direcao,.profs.equipe{grid-template-columns:minmax(0,1fr);gap:.75rem}
+  /* no celular o cartão vira uma linha, com a foto à esquerda */
+  .profs .prof{--foto-grande:56px;--foto:28px;flex-direction:row;align-items:center;gap:.875rem;border-radius:68px 40px 40px 40px}
+  .profs .prof .prof-foto{flex:none;width:min(7rem,30vw);border-radius:var(--foto-grande) var(--foto) var(--foto) var(--foto)}
+  .prof .cantinho{width:39%}
+  .prof-texto{padding:0;min-width:0;overflow-wrap:anywhere;hyphens:auto}
+  .profs .prof h3{font-size:1.25rem}
+  .grupo{margin-top:2.5rem}
+}
+
 /* telas menores */
 @media (max-width:1000px){
   .partners.five{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -411,7 +491,7 @@ tr>:last-child{border-radius:0 16px 16px 0}
 /* animações (só para quem não pede menos movimento) */
 @media screen and (prefers-reduced-motion:no-preference){
   /* antes do script armar as animações, o que vai entrar fica escondido */
-  html.pre :is(.atalhos>li,.courses>li,.steps>li,.stages>li,.teach-grid>li,.phases>li,.grads>li,.years>li,.contacts>li,[data-roll]){opacity:0}
+  html.pre :is(.atalhos>li,.courses>li,.steps>li,.stages>li,.teach-grid>li,.phases>li,.grads>li,.years>li,.contacts>li,.profs>li,[data-roll]){opacity:0}
   html.pre .hl::before,html.pre .hl::after{opacity:0}
   :root{--ease:cubic-bezier(.2,.7,.2,1)}
 

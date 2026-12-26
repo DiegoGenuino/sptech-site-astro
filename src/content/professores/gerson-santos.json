@@ -1,0 +1,12 @@
+{
+  "nome": "Gerson Santos",
+  "cargo": "Diretor de Operações, Coordenador do Curso de Análise e Desenvolvimento de Sistemas e Líder Pedagógico",
+  "grupo": "direcao",
+  "foto": "/img/professores/gerson-santos.jpg",
+  "bio": [
+    "Como diretor, Gerson é responsável técnico pelos cursos de graduação tecnológica e bacharelado da SPTech, promovendo uma simbiose constante entre a formação acadêmica e as demandas do mercado. É também coordenador do curso de Análise e Desenvolvimento de Sistemas.",
+    "Profissional com sólida carreira em tecnologia e gestão, com mais de 20 anos de experiência em projetos estratégicos e operações de alta complexidade. Atuou como executivo e gestor em empresas como Contax e TODO! Tecnologia, conduzindo iniciativas nas áreas de desenvolvimento de software, infraestrutura, automação, soluções multicanais e autosserviço. Ao longo da carreira, atuou em diferentes frentes técnicas e de consultoria, com ênfase em projetos de transformação digital, operações B2B e soluções para atendimento, CRM, SAC e integrações, atendendo grandes organizações dos setores de telecomunicações, financeiro e serviços.",
+    "Gerson tem mestrado pela Universidade de São Paulo (USP), seu mestrado tem como tema central o uso de inteligência artificial generativa para aprimorar o processo de ensino-aprendizagem no ensino superior voltado à área de tecnologia."
+  ],
+  "ordem": 4
+}

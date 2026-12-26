@@ -1,0 +1,12 @@
+{
+  "nome": "João Pedro",
+  "cargo": "Professor Titular e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/joao-pedro.jpg",
+  "bio": [
+    "Há mais de 5 anos colabora ministrando aulas na SPTech de linguagens de programação, apoiando na aprendizagem dos alunos para inserção no mercado de trabalho. Elabora práticas metodológicas para melhorias contínuas dos processos de ensino e aprendizagem de programação.",
+    "Atua como consultor técnico desde 2021, sendo Desenvolvedor FullStack em diversos projetos, desde captação de leads, gestão de cadastros e clientes, geração e envio de propostas, faturamento, gestão de contratos, integrações e sustentação desses projetos.",
+    "João Pedro tem graduação em Análise e Desenvolvimento de Sistemas, pela SPTech e pós-graduação em “Gestão e Liderança em Tecnologia”, pela mesma instituição. Sua formação acadêmica, complementada pela experiência profissional, permitiu a colaboração na criação de um método inovador para ensino de tecnologias e uso de ferramentas front-end."
+  ],
+  "ordem": 24
+}

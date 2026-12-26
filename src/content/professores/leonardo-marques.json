@@ -1,0 +1,12 @@
+{
+  "nome": "Leonardo Marques",
+  "cargo": "Coordenador de Socioemocional e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/leonardo-marques.jpg",
+  "bio": [
+    "Como Coordenador Acadêmico da SPTech, atua no programa de desenvolvimento de competências socioemocionais aos alunos do ensino superior de tecnologia pelo modelo de ensino da SPTech e no programa de parcerias e relacionamento com as empresas parceiras da faculdade. Como Líder Pedagógico, ministra aulas nas disciplinas de Pesquisa e Inovação, Tecnologia da Informação e Governança de TI.",
+    "Com longa experiência na área de gestão da Tecnologia da Informação, trabalhou em grandes empresas do setor e atuou em programas de transformação digital em Big Data&Analytics, IoT, User Experience, Marketing Digital, Infraestrutura e Serviços. Desde 2005 esteve à frente da gestão de pessoas e projetos de Tecnologia da Informação em ambientes complexos e múltiplas plataformas, com base nas melhores práticas e frameworks de gestão e compliance (ITIL, COBIT, PMI e Metodologias Ágeis), para os setores bancário, financeiro, elétrico, TI, Serviços, Saúde, Telecomunicações e Contact Center.",
+    "Leonardo tem graduação em Administração de Empresas, pela UNICID, pós-graduação em Psicologia Positiva, pela PUCRS e mestrado pela Universidade de São Paulo (USP)."
+  ],
+  "ordem": 11
+}

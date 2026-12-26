@@ -10,16 +10,16 @@ import { emOrdem } from '../lib/conteudo';
 const contatos = await emOrdem('contatos');
 const documentos = await emOrdem('documentos');
 ---
-<Base titulo="Documentos e contato">
+<Base titulo="Documentos e contato" descricao="Contatos da São Paulo Tech School, edital, manual do candidato, regimento e regulamentos.">
   <Secao>
     <Cabecalho texto="Fale com o setor certo ou abra um documento oficial da faculdade.">Documentos e <Destaque>contato</Destaque></Cabecalho>
     <ul class="contacts">
       {contatos.map((c) => <li><Icon nome={c.icone} /><h2 class="h3">{c.titulo}</h2>{c.linhas.map((l: string, n: number) => <p class={n === 0 ? 'strong' : ''}>{l}</p>)}</li>)}
     </ul>
-    <p class="after">Redes sociais: Instagram, TikTok e Facebook em sptech.school, e X em SptechSchool.</p>
+    <p class="after">Redes sociais: <a href="https://www.instagram.com/sptech.school" target="_blank" rel="noopener">Instagram</a>, <a href="https://www.tiktok.com/@sptech.school" target="_blank" rel="noopener">TikTok</a>, <a href="https://www.facebook.com/sptech.school" target="_blank" rel="noopener">Facebook</a> e <a href="https://x.com/SptechSchool" target="_blank" rel="noopener">X</a>.</p>
   </Secao>
   <Secao tom="white">
-    <Titulo texto="Nesta prévia, cada documento abre a página inicial do site oficial.">Documentos oficiais</Titulo>
+    <Titulo texto="Edital, manual do candidato e regulamentos da faculdade.">Documentos oficiais</Titulo>
     <ul class="files">
       {documentos.map((d) => <li><a href={d.url} target="_blank" rel="noopener"><Icon nome="file-text" /><span><strong>{d.titulo}</strong><span>{d.descricao}</span></span><Icon nome="external-link" class="i out" /></a></li>)}
     </ul>

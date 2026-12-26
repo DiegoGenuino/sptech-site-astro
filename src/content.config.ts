@@ -42,4 +42,9 @@ export const collections = {
     horarios: z.array(z.object({ curso: z.string(), linhas: z.array(z.object({ periodo: z.string(), horario: z.string(), situacao: z.string() })) })),
   })),
   historia: colecao('historia', z.object({ ano: z.string(), texto: z.string() })),
+  professores: colecao('professores', z.object({
+    nome: z.string(), cargo: z.string(), grupo: z.enum(['direcao', 'equipe']), foto: imagem,
+    // um item por parágrafo; vazio quando ainda não há biografia
+    bio: z.array(z.string()), ordem,
+  })),
 };

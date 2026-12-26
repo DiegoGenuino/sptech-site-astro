@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import Secao from '../components/Secao.astro';
+import Titulo from '../components/Titulo.astro';
+import Cabecalho from '../components/Cabecalho.astro';
+import Destaque from '../components/Destaque.astro';
+import Cantinho from '../components/Cantinho.astro';
+import Icon from '../components/Icon.astro';
+import { emOrdem } from '../lib/conteudo';
+import type { CollectionEntry } from 'astro:content';
+
+const professores = (await emOrdem('professores')) as CollectionEntry<'professores'>['data'][];
+const todos = professores.map((p, i) => ({ ...p, i, id: `bio-${p.foto.split('/').pop()!.replace(/\.\w+$/, '')}` }));
+const grupos = [
+  { chave: 'direcao', titulo: 'Direção' },
+  { chave: 'equipe', titulo: 'Coordenação e professores' },
+].map((g) => ({ ...g, pessoas: todos.filter((p) => p.grupo === g.chave) }));
+const falas = [
+  ['“Para que os jovens se abram ao verdadeiro aprendizado, professores e alunos precisam estabelecer vínculo. Vínculo se estabelece com tempo, com convívio e consistência.”', 'Alessandro Goulart', 'Presidente, SPTECH - São Paulo Tech School'],
+  ['“O papel de uma instituição de ensino superior vai além de transmitir conhecimento. O papel de uma faculdade é preparar os jovens para o mercado de trabalho, inclusive nos aspectos socioemocionais.”', 'Vera Goulart', 'Diretora Acadêmica, SPTECH - São Paulo Tech School'],
+];
+---
+<Base titulo="Corpo docente" descricao="Conheça a direção, a coordenação e os professores da São Paulo Tech School e a trajetória de cada um.">
+  <Secao>
+    <Cabecalho texto="É assim que chamamos nossos professores. Eles têm dedicação exclusiva e atuam em bloco.">Nossos <Destaque>líderes</Destaque> pedagógicos</Cabecalho>
+    <p class="intro-mais">Acreditamos que educar é mais do que uma profissão, é um propósito de vida. Pois para educar é necessário inspirar. E isso só se consegue quando professor e alunos estabelecem vínculo.</p>
+    {grupos.map((g) => (
+      <div class="grupo">
+        <h2 class="grupo-titulo">{g.titulo}</h2>
+        <ul class={`profs ${g.chave}`}>
+          {g.pessoas.map((p) => (
+            <li class="prof">
+              <div class="prof-foto"><img src={p.foto} width="500" height="500" alt="" loading="lazy" decoding="async" /><Cantinho i={p.i} /></div>
+              <div class="prof-texto">
+                <h3><button type="button" data-bio={p.id} aria-haspopup="dialog">{p.nome}</button></h3>
+                <p>{p.cargo}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </Secao>
+  <Secao tom="teal">
+    <Titulo><span class="vinculo">Mais que transmitir conhecimento, os professores são responsáveis por desenvolver os alunos, inclusive no ambiente profissional.</span></Titulo>
+    <div class="falas">
+      {falas.map(([fala, quem, cargo]) => (
+        <figure><blockquote>{fala}</blockquote><figcaption><strong>{quem}</strong><span>{cargo}</span></figcaption></figure>
+      ))}
+    </div>
+  </Secao>
+
+  {todos.map((p) => (
+    <dialog class="bio" id={p.id} aria-labelledby={`${p.id}-nome`}>
+      <div class="bio-caixa">
+        <button type="button" class="bio-x" aria-label="Fechar"><Icon nome="x" /></button>
+        <div class="bio-card">
+          <div class="bio-foto"><img src={p.foto} width="500" height="500" alt={`Foto de ${p.nome}`} loading="lazy" decoding="async" /><Cantinho i={p.i} /></div>
+          <div class="bio-info">
+            <h2 id={`${p.id}-nome`}>{p.nome}</h2>
+            <p class="bio-cargo">{p.cargo}</p>
+            <div class="bio-texto" tabindex="0">
+              {p.bio.length ? p.bio.map((t) => <p>{t}</p>) : <p>Biografia ainda não disponível.</p>}
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  ))}
+</Base>

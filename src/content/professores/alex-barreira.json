@@ -1,0 +1,12 @@
+{
+  "nome": "Alex Barreira",
+  "cargo": "Coordenador do Curso de Sistemas de Informação e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/alex-barreira.jpg",
+  "bio": [
+    "Coordenador do curso Sistemas de Informação e responsável pela equipe de Pesquisa e Desenvolvimento de Soluções em Inteligência Artificial da SPTech. Atua também como Professor nas disciplinas de Engenharia de Software, Modelagem de Processos Digitais e Pesquisa e Inovação.",
+    "Profissional com sólida trajetória na área de tecnologia, com ênfase no desenvolvimento e na gestão de plataformas missão crítica e equipes multidisciplinares. Entre 2009 e 2013, foi Executivo de Tecnologia na TODO! Tecnologia, liderando projetos para diferentes setores da indústria e contribuindo para posicionar a empresa entre as 10 maiores de tecnologia do país. Em seguida, atuou como Diretor de Serviços de TI do Grupo Contax, entre 2013 e 2014.",
+    "Alexander tem graduação em Processamento de Dados e pós-graduação em Administração e Marketing, pela FMU, MBA em Gestão e CRM, pelo IBMEC e Mestrado pela Universidade de São Paulo (USP), com foco na aplicação da Cultura Ágil no ensino superior em tecnologia."
+  ],
+  "ordem": 8
+}

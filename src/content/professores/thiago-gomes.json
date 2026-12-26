@@ -1,0 +1,12 @@
+{
+  "nome": "Thiago Gomes",
+  "cargo": "Professor Titular e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/thiago-gomes.jpg",
+  "bio": [
+    "Desde 2021, atua como docente da disciplina socioemocional para alunos do curso de Análise e Desenvolvimento de Sistemas, da SPTech.",
+    "Possui mais de 10 anos de experiencia na área de recursos humanos, sempre atuando dentro do subsistema de pessoas e cultura, passando por grandes empresas nacionais e multinacionais, como TIVIT, STEFANINI e QUALICORP. Participou e desenvolveu grandes projetos como implementação e acompanhamento de programas de trainee e estágios e constantemente participa de todas as etapas que envolvem a jornada de um jovem estagiário ou recém-formado nas organizações. Também possui experiência em programas de formação de líderes, ações que sustentam os pilares de clima e engajamento, entre outras atividades voltadas para área de desenvolvimento organizacional.",
+    "Thiago possui graduação em gestão de recursos humanos, pela antiga UBC – Universidade Brás Cubas, em 2010. Possui pós-graduação em Pedagogia Empresarial, pela FMU – Faculdades Metropolitanas Unidas Educacionais, com o tema do trabalho de conclusão do curso sendo “O papel da cultura organizacional e a sua disseminação a todos os profissionais”. Possui também pós-graduação em Gestão e Liderança em Tecnologia, pela SPTech, com o tema “Transformação digital e socioemocional nas instituições de ensino superior”. Além disso possui vários cursos livres e independentes sempre na área de recursos humanos."
+  ],
+  "ordem": 18
+}

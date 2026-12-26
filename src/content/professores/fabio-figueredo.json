@@ -1,0 +1,12 @@
+{
+  "nome": "Fábio Figueredo",
+  "cargo": "Professor Titular e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/fabio-figueredo.jpg",
+  "bio": [
+    "Atua na SPTech como professor especialista nas áreas de UX, Engenharia de Software, Design de Interação e Gestão de Projetos, com foco especial na interação humano-computador.",
+    "Possui uma trajetória marcada por cargos de liderança em grandes empresas, como Tech Lead na MRM (Grupo McCann), e Coordenador de Inteligência de Mídias na TODO! Tecnologia, onde liderou projetos premiados nacional e internacionalmente, como os Prêmios ABT e o Stevie Awards nos Estados Unidos. Além do papel de Diretor de Tecnologia em agências de publicidade, com foco em inovação e criatividade.",
+    "Fábio tem graduação em Administração de Empresas, com especialização em Sistemas de Informação, pela Faculdade Anhanguera, possui pós-graduação em Arquitetura de Software, pela Faculdade Focus e especialização em UI/UX, pela EBAC – Escola Britânica de Artes Criativas e Tecnologia, além de certificações internacionais como o Google UX Design Certificate."
+  ],
+  "ordem": 20
+}

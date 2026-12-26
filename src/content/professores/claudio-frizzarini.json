@@ -1,0 +1,12 @@
+{
+  "nome": "Cláudio Frizzarini",
+  "cargo": "Professor Titular e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/claudio-frizzarini.jpg",
+  "bio": [
+    "Ministra disciplinas alinhadas às diretrizes pedagógicas e ao mercado de trabalho desde 2019 na SPTech. Produziu e participou da produção de vários materiais didáticos para apoio às aulas de suas disciplinas.",
+    "Profissional com mais de 35 anos de experiencia em Tecnologia da Informação, atuando em empresas de médio e grande porte, atuando e gerenciando equipes nas áreas de desenvolvimento, infraestrutura, implantação e sustentação do ERP-SAP. Participou de vários processos de reestruturação organizacional. Tem sólidos conhecimentos nos processos de negócios relacionados ao agronegócio, cooperativa, indústria alimentícia, varejo e logística.",
+    "Claudio tem graduação em Matemática, pela Universidade São Judas Tadeu, especialização em Gestão de Projetos, pela Fundação Vanzolini, MBA em Gestão do Agronegócio, pela FGV-SP e mestrado pela Universidade de São Paulo (USP). O foco do seu mestrado foi a indução de árvore de classificação para dados desbalanceados."
+  ],
+  "ordem": 15
+}

@@ -1,0 +1,12 @@
+{
+  "nome": "Monteiro",
+  "cargo": "Professor Titular e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/monteiro.jpg",
+  "bio": [
+    "Atua nas disciplinas de Pesquisa e Inovação, Análise de Sistemas e Tecnologia da Informação da SPTech.",
+    "Possui conhecimento multidisciplinar com grande experiência na área de Administração, com ênfase nas áreas Comercial, Administração de Produção e Logística, onde atuou nas áreas de supervisão e gerência, entre 1983 e 2007. Entre janeiro e junho de 2007, fez uma transição de carreira para a área acadêmica, inicialmente atuando como professor no Centro Paula Souza e depois em outras Instituições de Ensino superior, em disciplinas como Gestão da Inovação, Desenvolvimento de modelos de negócio, Empreendedorismo, Marketing e Logística. Em junho de 2012, foi convidado a ser coordenador de projetos na área de capacitações do CPS, exercendo essa atividade até 2018. Em 2019, foi convidado a atuar na área de assessoria de inovação do CPS, onde ficou até 2024.",
+    "Monteiro tem graduação em Administração de Empresas, pela Universidade Camilo Castelo Branco, especialização em Engenharia de produção, pela USJT, possui certificações em gestão de projetos, licenciatura em Pedagogia, pela USP/CPS e mestrado pela Universidade de São Paulo (USP)."
+  ],
+  "ordem": 25
+}

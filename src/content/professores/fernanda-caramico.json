@@ -1,0 +1,12 @@
+{
+  "nome": "Fernanda Caramico",
+  "cargo": "Professora Titular e Líder Pedagógica",
+  "grupo": "equipe",
+  "foto": "/img/professores/fernanda-caramico.jpg",
+  "bio": [
+    "Atua principalmente nas disciplinas de Pesquisa e Inovação de primeiro e segundo ciclo da SPTech, sendo responsável pela gestão de Projetos transversais elaborados pelos alunos.",
+    "Atua na consultoria da SPTech Consulting, na área de Análise de Requisitos e Gestão de Projetos e como Supervisora e Líder dos estagiários ingressantes na empresa, gerenciando e direcionando suas alocações e apoiando-os em sua formação e desenvolvimento de suas habilidades técnicas e socioemocionais.",
+    "Fernanda tem graduação em Análise e Desenvolvimento de Sistemas, pela SPTech, pós-graduação em Gestão e Liderança em Tecnologia, também pela SPTech e mestrado pela Universidade de São Paulo (USP). Sua pesquisa, intitulada “Inteligência Emocional: a quintessência na Educação Continuada para os profissionais de Tecnologia da Informação” explora como as universidades podem ajudar os alunos a desenvolverem não só habilidades técnicas, mas também competências emocionais e sociais É também Analista de Qualidade certificada em CTFL (Certified Tester Foundation Level), pelo ISTQB e possui o título de UX Design Professional Certificate emitido pela UX Design Institute (Irlanda) em parceria com a ESPM (Escola Superior de Propaganda e Marketing)."
+  ],
+  "ordem": 21
+}

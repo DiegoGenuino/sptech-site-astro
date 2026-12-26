@@ -1,0 +1,12 @@
+{
+  "nome": "Manoel Almeida",
+  "cargo": "Professor Titular e Líder Pedagógico",
+  "grupo": "equipe",
+  "foto": "/img/professores/manoel-almeida.jpg",
+  "bio": [
+    "É professor, analista e desenvolvedor Backend em projetos internos da SPTech.",
+    "Trabalhou em diversos projetos no setor do mercado de energia elétrica. Sua principal contribuição é no desenvolvimento de APIs REST e processos de extração e tratamento de dados.",
+    "Manoel possui graduação em Análise e Desenvolvimento de Sistema, pela SPTech e pós-graduação em Gestão e Liderança em Tecnologia, pela mesma instituição."
+  ],
+  "ordem": 27
+}

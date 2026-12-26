@@ -1,0 +1,12 @@
+{
+  "nome": "Marise Miranda",
+  "cargo": "Coordenadora do Curso de Ciência da Computação e Líder Pedagógica",
+  "grupo": "equipe",
+  "foto": "/img/professores/marise-miranda.jpg",
+  "bio": [
+    "É Coordenadora do Curso de Ciência da Computação da SPTech. Desde 2017 colabora na gestão e condução do projeto pedagógico para estar alinhado às diretrizes e ao mercado de trabalho.",
+    "Possui experiência ao longo de 40 anos na área de engenharia industrial eletrônica e tecnologia. Atuou, entre 1981 e 2013, em diversas indústrias do segmento eletroeletrônico de embarcados, computadores e sistemas, como engenheira projetista e sócia executiva. Sua trajetória profissional é marcada pelo pioneirismo na implantação de sistemas de software livre e redes em órgãos públicos. Desenvolveu projetos especializados, hardware e software, aplicados à área de saúde, instrumentação e robótica, protocolos de comunicação e agentes inteligentes para automação e segurança. Atuou como coordenadora e diretora de área em instituições de ensino de grande porte em São Paulo, entre 2001 e 2014. Ministra aulas teórico/práticas em diversas disciplinas de tecnologia, desde 2000. É avaliadora ad hoc do INEP. Colabora em grupos de Machine Learning, IA e Dados.",
+    "Marise possui graduação em Engenharia Industrial Eletrônica, graduação em Ciência da Computação, especialização em Segurança do Trabalho e Meio Ambiente, mestrado e doutorado em Engenharia de Produção – Sistemas de Informação, pela UNIP. Possui diversas publicações de materiais autoinstrucionais de áreas técnicas da Computação."
+  ],
+  "ordem": 7
+}

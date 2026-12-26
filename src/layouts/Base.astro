@@ -6,21 +6,40 @@ import Logo from '../components/Logo.astro';
 import Botao from '../components/Botao.astro';
 import { PAGINAS } from '../lib/paginas';
 
-interface Props { titulo?: string }
-const { titulo } = Astro.props;
+interface Props { titulo?: string; descricao?: string }
+const {
+  titulo,
+  descricao = 'Faculdade de tecnologia em São Paulo com aulas presenciais, bolsa de 100% no primeiro período e estágio remunerado em empresas parceiras.',
+} = Astro.props;
 const atual = Astro.url.pathname.replace(/\.html$/, '').replace(/(.)\/$/, '$1');
 const aria = (href: string) => (href === atual ? 'page' : undefined);
-const nomeDoSite = 'Proposta não oficial de site para a SPTech';
+const nomeDoSite = 'SPTech · São Paulo Tech School';
+const tituloDaPagina = titulo ? `${titulo} | ${nomeDoSite}` : `${nomeDoSite} | Faculdade de tecnologia`;
+const endereco = new URL(atual || '/', Astro.site).href;
+const imagem = new URL('/og.png', Astro.site).href;
 ---
 <!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
-  <title>{titulo ? `${titulo} | ${nomeDoSite}` : nomeDoSite}</title>
-  <meta name="description" content="Proposta não oficial de estudante para o site de uma faculdade de tecnologia em São Paulo: cursos, estágio, empresas parceiras, mensalidades e processo seletivo." />
+  <title>{tituloDaPagina}</title>
+  <meta name="description" content={descricao} />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#13213f" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content={nomeDoSite} />
+  <meta property="og:title" content={tituloDaPagina} />
+  <meta property="og:description" content={descricao} />
+  <meta property="og:url" content={endereco} />
+  <meta property="og:image" content={imagem} />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SPTech: estude tecnologia com estágio garantido. Redesign por Diego Genuino." />
+  <meta name="twitter:card" content="summary_large_image" />
   <script is:inline>
     // antes de desenhar a página: contraste, tamanho da letra e, se houver animação, esconder o que vai entrar
     (function () {
@@ -72,8 +91,8 @@ const nomeDoSite = 'Proposta não oficial de site para a SPTech';
         <Botao href="/processo-seletivo" estilo="primary" icone="clipboard-list">Processo seletivo</Botao>
         <Botao href="/documentos" estilo="teal" icone="map-pin">Como chegar</Botao>
       </div>
-      <ul class="pills">{PAGINAS.slice(7).map(([href, nome]) => <li><a href={href}>{nome}</a></li>)}</ul>
-      <p class="disclaimer">Proposta não oficial de estudante. Não é o site da SPTech e não recolhe dados.</p>
+      <ul class="pills">{PAGINAS.slice(7).map(([href, nome]) => <li><a href={href} aria-current={aria(href)}>{nome}</a></li>)}</ul>
+      <p class="credito">Redesign por Diego Genuino, futuro aluno de ADS</p>
     </div>
   </footer>
   <script>
